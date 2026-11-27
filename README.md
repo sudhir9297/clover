@@ -1,4 +1,4 @@
-# Clover Product
+# Clover
 
 Interactive 3D heel configurator built with Next.js and React Three Fiber.
 

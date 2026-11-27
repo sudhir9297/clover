@@ -17,7 +17,7 @@ const Header = () => {
         </a>
 
         <a
-          href="https://github.com/sudhir9297/clover-product-page-r3f"
+          href="https://github.com/sudhir9297/clover"
           target="_blank"
           rel="noreferrer"
           className="h-6 w-6 cursor-pointer text-black"

@@ -16,11 +16,11 @@ const geistMono = localFont({
 export const metadata = {
   title: "Clover | Heel Brand",
   description: "Product Page for a 3D Heel",
-  metadataBase: new URL("https://clover-product-page.netlify.app"),
+  metadataBase: new URL("https://clover-3d.netlify.app"),
   openGraph: {
     title: "Clover | Heel Brand",
     description: "Product Page for a 3D Heel",
-    url: "https://clover-product-page.netlify.app/",
+    url: "https://clover-3d.netlify.app/",
     siteName: "Clover | Heel Brand",
     images: [
       {
